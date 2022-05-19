@@ -1,3 +1,8 @@
+# Running
+
+If you've installed it through a package manager, then you can launch it directly from your desktop environment.
+You can also run `geforcenow` _(or `io.github.hmlendea.geforcenow-electron` if you're using flatpak)_ in the terminal.
+
 # Keyboard shortcuts
 
  - **Super + F** / **F11**: Toggles the fullscreen mode ***(Fullscreen is always forced ON while gaming)***
