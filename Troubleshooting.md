@@ -1,7 +1,13 @@
 # Gamepad controls are not detected
 
-If you are using the flatpak version, you might need to give it permission to access `udev` as read-only, using the following command:
+If you are using the flatpak version, you might need to give it permission to access `udev` as read-only.
 
+In order to do so, you can do either of the following:
+- Through the GUI
+
+Use the Flatseal application to add the `/var/lib/flatpak/app:ro` filesystem for this app.
+
+- Through the command-line
 ```bash
 flatpak --user override --filesystem=/run/udev:ro io.github.hmlendea.geforcenow-electron
 ```
