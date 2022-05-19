@@ -9,6 +9,7 @@ In order to do so, you can do either of the following:
   - Scroll down to the ***Filesystem*** section
   - Click on the ***Add*** button to the right of *Other files*
   - Write `/run/udev:ro` in the newly-created empty textbox
+
 - Through the command-line
 ```bash
 flatpak --user override --filesystem=/run/udev:ro io.github.hmlendea.geforcenow-electron
