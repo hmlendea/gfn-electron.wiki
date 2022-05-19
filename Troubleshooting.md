@@ -5,7 +5,7 @@ If you are using the flatpak version, you might need to give it permission to ac
 In order to do so, you can do either of the following:
 - Through the GUI
 
-Use the Flatseal application to add the `/var/lib/flatpak/app:ro` filesystem for this app.
+Use the Flatseal application to add the `/run/udev:ro` filesystem for this app.
 
 - Through the command-line
 ```bash
