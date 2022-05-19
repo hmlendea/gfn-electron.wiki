@@ -18,3 +18,5 @@ You will need to launch the application with the `--filesystem=/run/udev:ro` arg
 
 3. Add the command-line argument
 ![](https://user-images.githubusercontent.com/36053358/168039795-888bad55-fc4e-43ec-b786-bed14e3af3a6.jpg)
+
+If that didn't fix the issue, you could also try [this fix](https://github.com/hmlendea/gfn-electron/wiki/Troubleshooting#gamepad-controls-are-not-detected).
