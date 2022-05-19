@@ -1,3 +1,11 @@
+# Gamepad controls are not detected
+
+If you are using the flatpak version, you might need to give it permission to access `udev` as read-only, using the following command:
+
+```bash
+flatpak --user override --filesystem=/run/udev:ro io.github.hmlendea.geforcenow-electron
+```
+
 # Steam Deck controls are not detected
 
 You will need to launch the application with the `--filesystem=/run/udev:ro` argument.
