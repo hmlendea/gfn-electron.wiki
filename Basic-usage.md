@@ -1,3 +1,11 @@
+# Keyboard shortcuts
+
+ - **Super + F** / **F11**: Toggles the fullscreen mode ***(Fullscreen is always forced ON while gaming)***
+ - **ALT + F4** / **F4**: Exits app
+ - **ALT + Home**: Switches back to the GeForce NOW Home page
+ - **CTRL + M**: Toggles the microphone
+ - **F12**: Toggles chrome dev tools
+
 # Command-line arguments
 
  - **--spoof-chromeos**: Uses a ChromeOS UserAgent string
