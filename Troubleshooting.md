@@ -4,9 +4,11 @@ If you are using the flatpak version, you might need to give it permission to ac
 
 In order to do so, you can do either of the following:
 - Through the GUI
-
-Use the Flatseal application to add the `/run/udev:ro` filesystem for this app.
-
+  - Open the [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal) application
+  - Choose the ***GeForce NOW Electron*** application in the left sidebar
+  - Scroll down to the ***Filesystem*** section
+  - Click on the ***Add*** button to the right of *Other files*
+  - Write `/run/udev:ro` in the newly-created empty textbox
 - Through the command-line
 ```bash
 flatpak --user override --filesystem=/run/udev:ro io.github.hmlendea.geforcenow-electron
