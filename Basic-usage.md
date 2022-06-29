@@ -8,7 +8,6 @@ You can also run `geforcenow` _(or `io.github.hmlendea.geforcenow-electron` if y
  - **ALT + Home**: Switches back to the GeForce NOW Home page
  - **CTRL + M**: Toggles the microphone
  - **CTRL + Shift + I**: Toggles the developer tools
- - **CTRL + Shift + P**: Creates a desktop launcher for the current game
  - **F12**: Toggles chrome dev tools
 
 # Command-line arguments
